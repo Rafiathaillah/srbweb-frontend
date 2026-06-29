@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Masuk Mahasiswa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="auth-panel" aria-label="Tentang SRB Aspirasi">
+      <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRB</span></a>
+      <div class="auth-copy">
+        <h1>Suaramu,<br>Perubahan Nyata.</h1>
+        <p>Platform aspirasi dan advokasi mahasiswa untuk menampung, memetakan, memproses, dan memantau aspirasi bersama Student Representative Board.</p>
+      </div>
+      <div class="auth-metrics">
+        <span>1.240 Aspirasi</span>
+        <span>634 Selesai</span>
+        <span>87 Advokasi</span>
+      </div>
+    </section>
+
+    <section class="auth-form-wrap" aria-label="Form masuk mahasiswa">
+      <form class="auth-form" action="mahasiswa-dashboard.html">
+        <h2>Masuk</h2>
+        <p>Pilih mode akses dan masukkan identitas kamu.</p>
+        <div class="mode-tabs" aria-label="Pilihan mode masuk">
+          <a class="active" href="index.html">Mahasiswa</a>
+          <a href="admin.html">Admin / SRB</a>
+        </div>
+        <div class="field">
+          <label for="email">Email Mahasiswa</label>
+          <input class="input" id="email" type="email" placeholder="nama@student.univ.ac.id" required>
+          <small>Cukup email universitas. Tautan masuk akan dikirim untuk verifikasi.</small>
+        </div>
+        <button class="btn block" type="submit">Kirim Tautan Masuk</button>
+        <p class="auth-note">Prototype ini langsung membuka dashboard setelah tombol diklik.</p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

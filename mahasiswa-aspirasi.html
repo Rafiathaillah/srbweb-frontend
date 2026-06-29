@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Cari Aspirasi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-left">
+        <a class="brand" href="mahasiswa-dashboard.html"><span class="brand-mark">S</span><span>SRB</span><small>Aspirasi</small></a>
+        <nav class="main-nav" aria-label="Navigasi mahasiswa">
+          <a href="mahasiswa-dashboard.html">Dashboard</a>
+          <a class="active" href="mahasiswa-aspirasi.html">Cari Aspirasi</a>
+          <a href="mahasiswa-advokasi.html">Advokasi</a>
+        </nav>
+      </div>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <div class="nav-right">
+        <a class="btn gold small" href="mahasiswa-aspirasi_kirim.html">+ Kirim Aspirasi</a>
+        <a class="icon-btn" href="mahasiswa-profil.html" aria-label="Profil">P</a>
+        <a class="btn soft small" href="index.html">Keluar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section-title">
+      <h1>Cari Aspirasi</h1>
+      <p>Halaman ini difokuskan untuk pencarian. Daftar penuh tetap bisa dilihat dari dashboard lewat trending dan tombol see more.</p>
+    </section>
+
+    <section class="search-panel">
+      <form class="search-grid" data-search-form>
+        <input class="input" type="search" placeholder="Cari kode, judul, atau kata kunci aspirasi..." data-search-input>
+        <select class="select" data-search-category>
+          <option value="all">Semua Kategori</option>
+          <option value="facility">Fasilitas</option>
+          <option value="curriculum">Kurikulum & Pendidikan</option>
+          <option value="digital">Digital & Operasional</option>
+          <option value="admin-service">Pelayanan Administrasi</option>
+        </select>
+        <select class="select" data-search-status>
+          <option value="all">Semua Status</option>
+          <option value="accepted">Diterima</option>
+          <option value="process">Diproses</option>
+          <option value="done">Selesai</option>
+        </select>
+      </form>
+    </section>
+
+    <section class="empty-state" data-search-empty></section>
+    <section class="card-list" data-search-results></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

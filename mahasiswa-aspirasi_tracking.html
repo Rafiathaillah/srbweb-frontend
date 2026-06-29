@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Tracking Aspirasi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-left">
+        <a class="brand" href="mahasiswa-dashboard.html"><span class="brand-mark">S</span><span>SRB</span><small>Aspirasi</small></a>
+        <nav class="main-nav" aria-label="Navigasi mahasiswa">
+          <a href="mahasiswa-dashboard.html">Dashboard</a>
+          <a class="active" href="mahasiswa-aspirasi.html">Cari Aspirasi</a>
+          <a href="mahasiswa-advokasi.html">Advokasi</a>
+        </nav>
+      </div>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <div class="nav-right">
+        <a class="btn gold small" href="mahasiswa-aspirasi_kirim.html">+ Kirim Aspirasi</a>
+        <a class="icon-btn" href="mahasiswa-profil.html" aria-label="Profil">P</a>
+        <a class="btn soft small" href="index.html">Keluar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page narrow">
+    <a class="btn linky" href="mahasiswa-dashboard.html">&lt;- Kembali</a>
+    <article class="detail-card">
+      <div class="pill-row"><span class="pill facility">Fasilitas</span><span class="pill process">Diproses</span></div>
+      <h1>Perbaikan AC Ruang Kelas Gedung B Lantai 3</h1>
+      <p>AC di ruang B3-201 hingga B3-205 sudah rusak selama 3 minggu dan membuat proses belajar sangat tidak nyaman terutama di siang hari.</p>
+      <div class="evidence-grid">
+        <div class="evidence-tile">Bukti pendukung: foto kondisi AC ruang B3-203</div>
+        <div class="evidence-tile">Bukti pendukung: jadwal kelas terdampak</div>
+      </div>
+      <div class="meta"><span>Pengirim: Mahasiswa FT 2021</span><span>10 Juni 2026</span><span>PIC: Ahmad Fauzi</span><span>Kode: SRB-FSL-2026-014</span></div>
+    </article>
+
+    <section class="profile-section">
+      <h2>Riwayat Tracking</h2>
+      <div class="timeline">
+        <article class="track-item">
+          <div class="track-dot">OK</div>
+          <div class="track-card">
+            <div class="track-head"><span class="pill accepted">Diterima</span><span class="hint">10 Jun 2026 - 09:15</span></div>
+            <p>Aspirasi diterima dan diverifikasi oleh admin SRB.</p>
+            <button class="btn ghost small" type="button" data-proof-button data-proof-title="Bukti Verifikasi" data-proof-body="Screenshot validasi awal, pengecekan duplikasi, dan persetujuan ringkasan publik dari pengirim.">Bukti Proses</button>
+          </div>
+        </article>
+        <article class="track-item">
+          <div class="track-dot">OK</div>
+          <div class="track-card">
+            <div class="track-head"><span class="pill process">Diproses</span><span class="hint">12 Jun 2026 - 14:30</span></div>
+            <p>Aspirasi diteruskan ke Bagian Fasilitas Kampus dengan data ruang dan jadwal kelas terdampak.</p>
+            <button class="btn ghost small" type="button" data-proof-button data-proof-title="Bukti Koordinasi" data-proof-body="Dokumentasi surat pengantar SRB, bukti email ke bagian fasilitas, dan catatan penerimaan laporan.">Bukti Proses</button>
+          </div>
+        </article>
+        <article class="track-item active">
+          <div class="track-dot">!</div>
+          <div class="track-card">
+            <div class="track-head"><span class="pill process">Diproses</span><span class="hint">14 Jun 2026 - 11:00</span></div>
+            <p>Tim teknisi dijadwalkan melakukan pengecekan dan SRB menunggu hasil inspeksi.</p>
+            <button class="btn brown small" type="button" data-proof-button data-proof-title="Bukti Jadwal Pengecekan" data-proof-body="Foto papan jadwal teknisi dan konfirmasi pesan dari bagian fasilitas untuk pengecekan ruang B3-201 sampai B3-205.">Bukti Proses</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" data-proof-modal>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="proof-title">
+      <div class="modal-head">
+        <h2 id="proof-title" data-proof-title>Bukti Proses</h2>
+        <button class="btn ghost small" type="button" data-modal-close>Tutup</button>
+      </div>
+      <div class="proof-preview" data-proof-body>Dokumentasi proses advokasi SRB.</div>
+      <p class="hint">Pada implementasi backend, area ini dapat menampilkan file foto, PDF, atau tautan dokumen resmi.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

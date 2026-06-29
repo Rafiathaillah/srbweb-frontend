@@ -1,0 +1,90 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Kirim Aspirasi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-left">
+        <a class="brand" href="mahasiswa-dashboard.html"><span class="brand-mark">S</span><span>SRB</span><small>Aspirasi</small></a>
+        <nav class="main-nav" aria-label="Navigasi mahasiswa">
+          <a href="mahasiswa-dashboard.html">Dashboard</a>
+          <a href="mahasiswa-aspirasi.html">Cari Aspirasi</a>
+          <a href="mahasiswa-advokasi.html">Advokasi</a>
+        </nav>
+      </div>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <div class="nav-right">
+        <a class="btn gold small" href="mahasiswa-aspirasi_kirim.html">+ Kirim Aspirasi</a>
+        <a class="icon-btn" href="mahasiswa-profil.html" aria-label="Profil">P</a>
+        <a class="btn soft small" href="index.html">Keluar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page narrow">
+    <form class="form-page" data-demo-submit="Aspirasi berhasil dikirim di prototype. Admin SRB akan memvalidasi publikasi dan tindak lanjutnya.">
+      <a class="btn linky" href="mahasiswa-dashboard.html">&lt;- Kembali</a>
+      <div class="section-title">
+        <h1>Kirim Aspirasi</h1>
+        <p>Isi formulir di bawah untuk menyampaikan aspirasi atau keluhan. Detail privat hanya terlihat oleh admin SRB.</p>
+      </div>
+
+      <div class="field">
+        <label for="judul">Judul Aspirasi *</label>
+        <input class="input" id="judul" type="text" placeholder="Tuliskan judul aspirasi secara singkat dan jelas" required>
+      </div>
+
+      <div class="field">
+        <label for="deskripsi">Deskripsi *</label>
+        <textarea class="textarea" id="deskripsi" placeholder="Jelaskan latar belakang, masalah yang terjadi, data awal, dan solusi yang diharapkan." required></textarea>
+      </div>
+
+      <div class="field">
+        <span class="form-label">Kategori Aspirasi *</span>
+        <div class="category-picks">
+          <label class="choice"><input type="radio" name="kategori" checked><span>Kurikulum & Pend.</span></label>
+          <label class="choice"><input type="radio" name="kategori"><span>Digital & Operasional</span></label>
+          <label class="choice"><input type="radio" name="kategori"><span>Pelayanan Adm.</span></label>
+          <label class="choice"><input type="radio" name="kategori"><span>Fasilitas</span></label>
+          <label class="choice"><input type="radio" name="kategori"><span>Lainnya</span></label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="bukti">Bukti Pendukung</label>
+        <label class="upload-box" for="bukti">
+          <span>Klik untuk unggah file<br><small>PNG, JPG, atau PDF maksimal 10 MB</small></span>
+        </label>
+        <input class="input is-hidden" id="bukti" type="file" accept=".png,.jpg,.jpeg,.pdf">
+      </div>
+
+      <div class="field">
+        <span class="form-label">Visibilitas</span>
+        <div class="visibility-options">
+          <label class="visibility-card">
+            <span><input type="radio" name="visibility" checked>Publik setelah disetujui</span>
+            <small>Aspirasi dapat dilihat dan divoting oleh mahasiswa lain setelah admin memastikan pengirim menyetujui ringkasan publik.</small>
+          </label>
+          <label class="visibility-card">
+            <span><input type="radio" name="visibility">Privat / Non-publik</span>
+            <small>Hanya admin dan PIC SRB yang dapat melihat detail. Dashboard publik hanya dapat menampilkan kode bila dibutuhkan.</small>
+          </label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="kontak">Kontak Opsional</label>
+        <input class="input" id="kontak" type="text" placeholder="Nomor WhatsApp atau email jika admin perlu menghubungi kamu untuk klarifikasi.">
+      </div>
+
+      <button class="btn block" type="submit">Kirim Aspirasi</button>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

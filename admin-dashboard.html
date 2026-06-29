@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Dashboard Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-left">
+        <a class="brand" href="admin-dashboard.html"><span class="brand-mark">S</span><span>SRB</span><small>Admin</small></a>
+        <nav class="main-nav" aria-label="Navigasi admin">
+          <a class="active" href="admin-dashboard.html">Dashboard</a>
+          <a href="admin-profil.html">Profil</a>
+        </nav>
+      </div>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <div class="nav-right">
+        <a class="btn soft small" href="admin.html">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-layout">
+    <aside class="admin-sidebar">
+      <h2>Kategori</h2>
+      <nav class="category-nav" aria-label="Filter kategori admin">
+        <button class="active" type="button" data-admin-filter="all">Semua Aspirasi</button>
+        <button type="button" data-admin-filter="curriculum">Kurikulum & Pendidikan</button>
+        <button type="button" data-admin-filter="digital">Digital & Operasional</button>
+        <button type="button" data-admin-filter="admin-service">Pelayanan Administrasi</button>
+        <button type="button" data-admin-filter="facility">Fasilitas</button>
+        <button type="button" data-admin-filter="other">Lainnya</button>
+      </nav>
+    </aside>
+
+    <section class="admin-main">
+      <div class="toolbar">
+        <div>
+          <h1>Dashboard Admin</h1>
+          <p class="hint">Validasi aspirasi, kelola publikasi, dan tambahkan progress beserta bukti proses.</p>
+        </div>
+      </div>
+
+      <article class="admin-card" data-admin-card data-category="digital">
+        <div class="pill-row"><span class="pill digital">Digital & Operasional</span><span class="pill process">Diproses</span><span class="pill published" data-publish-state>Published</span></div>
+        <h3>Sistem Antrian KRS Online Sering Error</h3>
+        <p>Setiap periode pengisian KRS, sistem sering crash karena beban tinggi. Mahasiswa perlu bergadang untuk mendapatkan slot mata kuliah pilihan.</p>
+        <div class="meta"><span>Pengirim: Anisa Rahma</span><span>5 Jun 2026</span><span>Upvote: 305</span><span>Downvote: 3</span><span>PIC: Ahmad Fauzi</span></div>
+        <div class="admin-actions">
+          <button class="btn ghost small" type="button" data-progress-toggle>Update Progress</button>
+        </div>
+        <div class="progress-form is-hidden">
+          <div class="form-row">
+            <select class="select" aria-label="Status baru">
+              <option>Diterima</option>
+              <option selected>Diproses</option>
+              <option>Selesai</option>
+              <option>Ditolak</option>
+            </select>
+            <input class="input" type="text" placeholder="PIC atau pihak terkait">
+          </div>
+          <textarea class="textarea" placeholder="Tulis catatan update progress aspirasi..."></textarea>
+          <label class="mini-upload">Upload bukti proses: foto, PDF, atau dokumen pendukung</label>
+          <div class="admin-actions">
+            <button class="btn small" type="button" data-save-progress>Simpan Update</button>
+            <button class="btn ghost small" type="button" data-cancel-progress>Batal</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="admin-card" data-admin-card data-category="curriculum">
+        <div class="pill-row"><span class="pill curriculum">Kurikulum & Pendidikan</span><span class="pill process">Diproses</span><span class="pill private" data-publish-state>Belum Dipublish</span></div>
+        <h3>Beasiswa untuk Mahasiswa Berprestasi dari Keluarga Kurang Mampu</h3>
+        <p>Perlu tambahan kuota beasiswa khusus untuk mahasiswa berprestasi agar tidak putus studi.</p>
+        <div class="meta"><span>Pengirim: Fitri Handayani</span><span>1 Jun 2026</span><span>Upvote: 267</span><span>Downvote: 1</span><span>Visibilitas: privat sampai pengirim menyetujui ringkasan publik</span></div>
+        <div class="admin-actions">
+          <button class="btn brown small" type="button" data-publish>Publish</button>
+          <button class="btn ghost small" type="button" data-progress-toggle>Update Progress</button>
+        </div>
+        <div class="progress-form is-hidden">
+          <div class="form-row">
+            <select class="select" aria-label="Status baru"><option>Diterima</option><option selected>Diproses</option><option>Selesai</option><option>Ditolak</option></select>
+            <input class="input" type="text" placeholder="PIC atau pihak terkait">
+          </div>
+          <textarea class="textarea" placeholder="Tulis catatan update progress aspirasi..."></textarea>
+          <label class="mini-upload">Upload bukti proses: surat, foto audiensi, atau file pendukung</label>
+          <div class="admin-actions"><button class="btn small" type="button" data-save-progress>Simpan Update</button><button class="btn ghost small" type="button" data-cancel-progress>Batal</button></div>
+        </div>
+      </article>
+
+      <article class="admin-card" data-admin-card data-category="facility">
+        <div class="pill-row"><span class="pill facility">Fasilitas</span><span class="pill process">Diproses</span><span class="pill published" data-publish-state>Published</span></div>
+        <h3>Perbaikan AC Ruang Kelas Gedung B Lantai 3</h3>
+        <p>AC di beberapa ruang kelas rusak dan mengganggu kegiatan belajar. Bukti awal berupa foto dan jadwal kelas sudah masuk.</p>
+        <div class="meta"><span>Pengirim: Budi Santoso</span><span>10 Jun 2026</span><span>Upvote: 142</span><span>Downvote: 4</span><span>PIC: Ahmad Fauzi</span></div>
+        <div class="admin-actions"><button class="btn ghost small" type="button" data-progress-toggle>Update Progress</button></div>
+        <div class="progress-form is-hidden">
+          <div class="form-row"><select class="select"><option>Diterima</option><option selected>Diproses</option><option>Selesai</option><option>Ditolak</option></select><input class="input" type="text" placeholder="PIC atau pihak terkait"></div>
+          <textarea class="textarea" placeholder="Tulis catatan update progress aspirasi..."></textarea>
+          <label class="mini-upload">Upload bukti proses: foto teknisi, surat pengantar, atau PDF</label>
+          <div class="admin-actions"><button class="btn small" type="button" data-save-progress>Simpan Update</button><button class="btn ghost small" type="button" data-cancel-progress>Batal</button></div>
+        </div>
+      </article>
+
+      <article class="admin-card" data-admin-card data-category="admin-service">
+        <div class="pill-row"><span class="pill admin-service">Pelayanan Administrasi</span><span class="pill accepted">Diterima</span><span class="pill private" data-publish-state>Privat</span></div>
+        <h3>SRB-ADM-2026-017</h3>
+        <p>Detail aspirasi disembunyikan dari publik karena pengirim memilih non-publik. Admin tetap dapat melihat seluruh data untuk pemetaan dan advokasi.</p>
+        <div class="meta"><span>Pengirim: Nama disembunyikan di publik</span><span>2 Jun 2026</span><span>Upvote: 76</span><span>Downvote: 5</span><span>PIC: Sari Dewi</span></div>
+        <div class="admin-actions"><button class="btn ghost small" type="button" data-progress-toggle>Update Progress</button></div>
+        <div class="progress-form is-hidden">
+          <div class="form-row"><select class="select"><option selected>Diterima</option><option>Diproses</option><option>Selesai</option><option>Ditolak</option></select><input class="input" type="text" placeholder="PIC atau pihak terkait"></div>
+          <textarea class="textarea" placeholder="Tulis catatan update progress aspirasi..."></textarea>
+          <label class="mini-upload">Upload bukti proses privat untuk arsip internal SRB</label>
+          <div class="admin-actions"><button class="btn small" type="button" data-save-progress>Simpan Update</button><button class="btn ghost small" type="button" data-cancel-progress>Batal</button></div>
+        </div>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

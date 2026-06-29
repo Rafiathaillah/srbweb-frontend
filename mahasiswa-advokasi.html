@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Advokasi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-left">
+        <a class="brand" href="mahasiswa-dashboard.html"><span class="brand-mark">S</span><span>SRB</span><small>Aspirasi</small></a>
+        <nav class="main-nav" aria-label="Navigasi mahasiswa">
+          <a href="mahasiswa-dashboard.html">Dashboard</a>
+          <a href="mahasiswa-aspirasi.html">Cari Aspirasi</a>
+          <a class="active" href="mahasiswa-advokasi.html">Advokasi</a>
+        </nav>
+      </div>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <div class="nav-right">
+        <a class="btn gold small" href="mahasiswa-aspirasi_kirim.html">+ Kirim Aspirasi</a>
+        <a class="icon-btn" href="mahasiswa-profil.html" aria-label="Profil">P</a>
+        <a class="btn soft small" href="index.html">Keluar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section-title">
+      <h1>Advokasi SRB</h1>
+      <p>Daftar aspirasi yang sudah memiliki hasil advokasi, termasuk diterima, selesai, ditolak, atau mendapat jawaban resmi pihak terkait.</p>
+    </section>
+
+    <section class="card-list">
+      <article class="card compact advocacy-card">
+        <div>
+          <div class="status-line"><span class="pill curriculum">Kebijakan Akademik</span><span class="pill done">Selesai</span></div>
+          <h3>Advokasi Kebijakan Dispensasi Kehadiran untuk Mahasiswa Berprestasi</h3>
+          <div class="meta"><span>15 Mei 2026</span><span>Kode publik: SRB-KBK-2026-004</span></div>
+          <div class="result-box"><strong>Hasil:</strong> Berhasil. SK Rektor No. 045/2026 telah diterbitkan.</div>
+        </div>
+        <button class="btn brown small" type="button" data-proof-button data-proof-title="Advocation Report" data-proof-body="Ringkasan laporan advokasi: kronologi aspirasi, data pendukung, notulensi audiensi, keputusan rektorat, dan status implementasi kebijakan.">Advocation Report</button>
+      </article>
+
+      <article class="card compact advocacy-card">
+        <div>
+          <div class="status-line"><span class="pill admin-service">Keuangan</span><span class="pill process">Jawaban Resmi</span></div>
+          <h3>Advokasi Transparansi Dana BOP Mahasiswa</h3>
+          <div class="meta"><span>20 April 2026</span><span>Kode publik: SRB-KEU-2026-011</span></div>
+          <div class="result-box"><strong>Hasil:</strong> Rektorat berjanji menerbitkan laporan Q2 2026 yang dapat diakses mahasiswa.</div>
+        </div>
+        <button class="btn brown small" type="button" data-proof-button data-proof-title="Advocation Report" data-proof-body="Laporan memuat tuntutan transparansi, daftar pertanyaan mahasiswa, jawaban pihak terkait, dan jadwal publikasi laporan.">Advocation Report</button>
+      </article>
+
+      <article class="card compact advocacy-card">
+        <div>
+          <div class="status-line"><span class="pill other">Kesehatan</span><span class="pill accepted">Disetujui</span></div>
+          <h3>SRB-PRV-2026-018</h3>
+          <div class="meta"><span>1 Juni 2026</span><span>Judul privat atas permintaan pengirim</span></div>
+          <div class="result-box"><strong>Hasil:</strong> Kampus menyetujui pembahasan pembentukan layanan konseling psikologis gratis.</div>
+        </div>
+        <button class="btn brown small" type="button" data-proof-button data-proof-title="Advocation Report" data-proof-body="Laporan publik hanya menampilkan kode aspirasi, status, data agregat, dan hasil advokasi tanpa membuka identitas maupun detail sensitif pengirim.">Advocation Report</button>
+      </article>
+    </section>
+  </main>
+
+  <div class="modal" data-proof-modal>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="proof-title">
+      <div class="modal-head">
+        <h2 id="proof-title" data-proof-title>Advocation Report</h2>
+        <button class="btn ghost small" type="button" data-modal-close>Tutup</button>
+      </div>
+      <div class="proof-preview" data-proof-body>Laporan advokasi SRB.</div>
+      <p class="hint">Pada versi produksi, laporan ini dapat berupa ringkasan publik, file PDF, atau lampiran keputusan.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

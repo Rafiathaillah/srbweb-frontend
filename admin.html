@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Masuk Admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="auth-panel" aria-label="Tentang SRB Aspirasi">
+      <a class="brand" href="index.html"><span class="brand-mark">S</span><span>SRB</span></a>
+      <div class="auth-copy">
+        <h1>Suaramu,<br>Perubahan Nyata.</h1>
+        <p>Ruang kerja internal SRB untuk memvalidasi aspirasi, mengatur publikasi, menambahkan bukti proses, dan mengelola advokasi mahasiswa.</p>
+      </div>
+      <div class="auth-metrics">
+        <span>1.240 Aspirasi</span>
+        <span>287 Diproses</span>
+        <span>34 Sidang</span>
+      </div>
+    </section>
+
+    <section class="auth-form-wrap" aria-label="Form masuk admin">
+      <form class="auth-form" action="admin-dashboard.html">
+        <h2>Masuk</h2>
+        <p>Pilih mode akses dan masukkan identitas internal.</p>
+        <div class="mode-tabs" aria-label="Pilihan mode masuk">
+          <a href="index.html">Mahasiswa</a>
+          <a class="active" href="admin.html">Admin / SRB</a>
+        </div>
+        <div class="field">
+          <label for="username">Username Admin</label>
+          <input class="input" id="username" type="text" placeholder="admin.srb" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input class="input" id="password" type="password" placeholder="Masukkan password" required>
+        </div>
+        <button class="btn block" type="submit">Masuk sebagai Admin</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

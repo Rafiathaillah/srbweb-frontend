@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SRB Aspirasi - Dashboard Mahasiswa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="nav-left">
+        <a class="brand" href="mahasiswa-dashboard.html"><span class="brand-mark">S</span><span>SRB</span><small>Aspirasi</small></a>
+        <nav class="main-nav" aria-label="Navigasi mahasiswa">
+          <a class="active" href="mahasiswa-dashboard.html">Dashboard</a>
+          <a href="mahasiswa-aspirasi.html">Cari Aspirasi</a>
+          <a href="mahasiswa-advokasi.html">Advokasi</a>
+        </nav>
+      </div>
+      <button class="menu-toggle" type="button" data-menu-toggle>Menu</button>
+      <div class="nav-right">
+        <a class="btn gold small" href="mahasiswa-aspirasi_kirim.html">+ Kirim Aspirasi</a>
+        <a class="icon-btn" href="mahasiswa-profil.html" aria-label="Profil">P</a>
+        <a class="btn soft small" href="index.html">Keluar</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero-panel">
+      <p>Selamat datang, Mahasiswa</p>
+      <h1>Platform Aspirasi & Advokasi Mahasiswa</h1>
+      <p>Sampaikan aspirasi, dukung aspirasi yang sudah dipublikasi, dan pantau langkah nyata yang diproses oleh SRB.</p>
+      <div class="pill-row">
+        <a class="btn gold" href="mahasiswa-aspirasi_kirim.html">+ Kirim Aspirasi</a>
+        <a class="btn soft" href="#trending">Lihat Trending</a>
+      </div>
+    </section>
+
+    <section aria-label="Ringkasan aspirasi">
+      <div class="toolbar">
+        <div>
+          <h2>Ringkasan Aspirasi</h2>
+          <p class="hint">Default menampilkan data bulan ini. Ubah range untuk melihat periode lain.</p>
+        </div>
+        <div class="range-control">
+          <label for="range">Range</label>
+          <select class="select" id="range" data-range-select>
+            <option value="day">This day</option>
+            <option value="week">This week</option>
+            <option value="month" selected>This month</option>
+            <option value="year">This year</option>
+            <option value="lastYear">Last year</option>
+          </select>
+        </div>
+      </div>
+      <div class="stats-row">
+        <article class="stat-card">
+          <span class="stat-icon">DOC</span>
+          <strong data-stat-total>126</strong>
+          <span>Total Aspirasi <span data-range-caption>Bulan ini</span></span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-icon">TIME</span>
+          <strong data-stat-process>48</strong>
+          <span>Sedang Diproses</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-icon">OK</span>
+          <strong data-stat-done>33</strong>
+          <span>Sudah Selesai</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="trending" aria-label="Aspirasi terpopuler">
+      <div class="toolbar">
+        <div>
+          <h2>Aspirasi Terpopuler</h2>
+          <p class="hint">Trending di-refresh per bulan berdasarkan upvote dan downvote aspirasi yang disetujui untuk publikasi.</p>
+        </div>
+      </div>
+      <div class="card-list">
+        <article class="card">
+          <div class="vote-box"><span class="up">^</span><span>305</span><span class="down">v</span><span>3</span></div>
+          <div>
+            <div class="pill-row"><span class="pill digital">Digital & Operasional</span><span class="pill process">Diproses</span></div>
+            <h3>Sistem Antrian KRS Online Sering Error</h3>
+            <p>Sistem sering crash ketika periode pengisian KRS. Detail yang tampil adalah versi publik yang sudah disetujui pengirim.</p>
+            <div class="meta"><span>5 Jun 2026</span><span>Mahasiswa FIK 2024</span><span>SRB-DGT-2026-021</span></div>
+            <a class="btn linky small" href="mahasiswa-aspirasi_tracking.html">Lihat Detail -&gt;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="vote-box"><span class="up">^</span><span>213</span><span class="down">v</span><span>7</span></div>
+          <div>
+            <div class="pill-row"><span class="pill curriculum">Kurikulum & Pend.</span><span class="pill done">Selesai</span></div>
+            <h3>Revisi Kurikulum Mata Kuliah Kewirausahaan</h3>
+            <p>Kurikulum masih dominan teori dan perlu penguatan praktik lapangan serta kerja sama UMKM.</p>
+            <div class="meta"><span>20 Mei 2026</span><span>Mahasiswa FEB 2022</span><span>SRB-KRP-2026-005</span></div>
+            <a class="btn linky small" href="mahasiswa-aspirasi_tracking.html">Lihat Detail -&gt;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="vote-box"><span class="up">^</span><span>142</span><span class="down">v</span><span>4</span></div>
+          <div>
+            <div class="pill-row"><span class="pill facility">Fasilitas</span><span class="pill process">Diproses</span></div>
+            <h3>Perbaikan AC Ruang Kelas Gedung B Lantai 3</h3>
+            <p>AC di ruang B3-201 hingga B3-205 rusak selama 3 minggu dan mengganggu proses belajar.</p>
+            <div class="meta"><span>10 Jun 2026</span><span>Mahasiswa FT 2021</span><span>SRB-FSL-2026-014</span></div>
+            <a class="btn linky small" href="mahasiswa-aspirasi_tracking.html">Lihat Detail -&gt;</a>
+          </div>
+        </article>
+        <article class="card is-hidden" data-extra>
+          <div class="vote-box"><span class="up">^</span><span>89</span><span class="down">v</span><span>12</span></div>
+          <div>
+            <div class="pill-row"><span class="pill curriculum">Kurikulum & Pend.</span><span class="pill accepted">Diterima</span></div>
+            <h3>Penambahan Jadwal Perpustakaan di Akhir Pekan</h3>
+            <p>Mahasiswa membutuhkan akses perpustakaan Sabtu dan Minggu untuk tugas serta penelitian.</p>
+            <div class="meta"><span>8 Jun 2026</span><span>Mahasiswa FISIP 2023</span><span>SRB-KRP-2026-009</span></div>
+            <a class="btn linky small" href="mahasiswa-aspirasi_tracking.html">Lihat Detail -&gt;</a>
+          </div>
+        </article>
+        <article class="card is-hidden" data-extra>
+          <div class="vote-box"><span class="up">^</span><span>76</span><span class="down">v</span><span>5</span></div>
+          <div>
+            <div class="pill-row"><span class="pill admin-service">Pelayanan Administrasi</span><span class="pill process">Diproses</span></div>
+            <h3>Kode Privat SRB-ADM-2026-017</h3>
+            <p>Ringkasan sudah disetujui untuk publikasi. Identitas dan detail sensitif tetap tidak ditampilkan.</p>
+            <div class="meta"><span>2 Jun 2026</span><span>Identitas disamarkan</span><span>SRB-ADM-2026-017</span></div>
+            <a class="btn linky small" href="mahasiswa-aspirasi_tracking.html">Lihat Detail -&gt;</a>
+          </div>
+        </article>
+      </div>
+      <div class="load-more-wrap">
+        <button class="btn ghost" type="button" data-load-more>See More</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
